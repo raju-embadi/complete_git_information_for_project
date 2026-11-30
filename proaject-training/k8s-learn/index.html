@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kubernetes from Zero</title>
+<script>
+(function(){try{var t=localStorage.getItem('k8s.theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Course navigation"></aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="menu" aria-label="Open menu" type="button">☰</button>
+      <span class="topbar-title">Kubernetes from Zero</span>
+      <button class="icon-btn" id="theme" aria-label="Toggle theme" type="button">◐</button>
+    </header>
+    <main id="view"></main>
+    <footer class="foot">Learning content is based on the official <a href="https://kubernetes.io/docs/home/" target="_blank" rel="noopener">Kubernetes documentation</a>. The terminal is a simulation, so nothing here touches a real cluster.</footer>
+  </div>
+</div>
+
+<script src="js/levels.js"></script>
+<script src="js/diagrams.js"></script>
+<script src="js/terminal.js"></script>
+<script src="js/lessons/00-why-kubernetes.js"></script>
+<script src="js/lessons/l0-foundations.js"></script>
+<script src="js/lessons/l1-core-objects.js"></script>
+<script src="js/lessons/l2-networking.js"></script>
+<script src="js/lessons/l3-config-storage.js"></script>
+<script src="js/lessons/l4-workloads-ops.js"></script>
+<script src="js/lessons/l5-security.js"></script>
+<script src="js/lessons/l6a-advanced-tooling.js"></script>
+<script src="js/lessons/l6b-advanced-ops.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
